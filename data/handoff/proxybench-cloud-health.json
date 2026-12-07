@@ -1,14 +1,17 @@
 {
-  "seed": "b25fe3ecd29fa520681151a5100bdfbc",
-  "fixed_sources": {},
-  "fixed_fetched_this_round": false,
-  "fixed_source_count": 0,
-  "excluded_ip_count": 39675,
+  "seed": "2a186f158fb451c0c3315f4920587966",
+  "fixed_sources": {
+    "fixed-source-a": 8257,
+    "fixed-source-b": 45
+  },
+  "fixed_fetched_this_round": true,
+  "fixed_source_count": 8290,
+  "excluded_ip_count": 0,
   "cloudflare_official_count": 10000,
   "jp_supplement_count": 19,
   "authorized_proxy_count": 0,
-  "candidate_total": 10019,
-  "unique_candidate_count": 10000,
+  "candidate_total": 21033,
+  "unique_candidate_count": 18308,
   "official_ipv4_ranges": [
     "173.245.48.0/20",
     "103.21.244.0/22",
@@ -31,12 +34,12 @@
   "source_from_cache": {
     "gslege-jp-hint": false
   },
-  "continuation": true,
-  "session_id": "23693056b7e398ff445717bbec05ff42",
-  "cycle": 2,
-  "fetch_id": "080cf43f03d9fb65094d8351a2501ecb",
+  "continuation": false,
+  "session_id": "cd4a248c1d43ccf48108feb34b345565",
+  "cycle": 1,
+  "fetch_id": "6eaa503203c0231967101fd4c5c09e96",
   "first_round_sources": {
-    "fixed-source-a": 9347,
+    "fixed-source-a": 8257,
     "fixed-source-b": 45
   }
 }
