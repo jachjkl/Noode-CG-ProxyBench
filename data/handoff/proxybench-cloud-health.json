@@ -1,9 +1,9 @@
 {
-  "seed": "89939f6d21722585959258c4c123b760",
+  "seed": "9167afcbbd74be34de135b3eda3302d1",
   "fixed_sources": {},
   "fixed_fetched_this_round": false,
   "fixed_source_count": 0,
-  "excluded_ip_count": 39474,
+  "excluded_ip_count": 49474,
   "cloudflare_official_count": 10000,
   "jp_supplement_count": 19,
   "authorized_proxy_count": 0,
@@ -33,8 +33,8 @@
   },
   "continuation": true,
   "session_id": "4969459de59cec613d76972598c61b7a",
-  "cycle": 2,
-  "fetch_id": "f1d153888d2b1e8e8f54e4a18ed286c5",
+  "cycle": 3,
+  "fetch_id": "9a4042b5865c0f0659776fd91822daf4",
   "first_round_sources": {
     "fixed-source-a": 8053,
     "fixed-source-b": 45
